@@ -1,0 +1,9 @@
+{
+  "service": "luminara-eu",
+  "module": "eu_upgrade.roi_tile_planner",
+  "edition": "eu",
+  "licence": "BSD-3-Clause / BSD-2-Clause / MIT (per-file)",
+  "port": 8080,
+  "tile": 512,
+  "overlap": 32
+}
